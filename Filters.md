@@ -16,7 +16,7 @@ add_filter( 'wp2d_title_filter',
 
 ### "Originally posted at" link filter
 This filter changes the link to the original post included in the end of your diaspora* post.
-``
+
 Usage:
 ```
 add_filter( 'wp2d_posted_at_link_filter', 
