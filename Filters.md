@@ -1,7 +1,7 @@
 # Filters
 WP to diaspora* provides some filters to change it's default style.
 
-## Title filter
+### Title filter
 This filter changes the title, included in the beginning of your diaspora* post.
 
 Usage example: for a ```<h3>``` title ```</h3>```,
