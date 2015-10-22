@@ -1,4 +1,3 @@
-# Filters
 WP to diaspora* provides some filters to change it's default style.
 
 ### Title filter
