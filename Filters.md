@@ -6,7 +6,7 @@ The examples above use markdown syntax inside sprintf function, but HTML can als
 This filter changes the title, included in the beginning of your diaspora* post.
 
 Usage:
-```
+```php
 add_filter( 'wp2d_title_filter', 
             function( $default, $link, $title ) {
                 return sprintf('[**%2$s**](%1$s %1$s")', 
@@ -18,7 +18,7 @@ add_filter( 'wp2d_title_filter',
 This filter changes the link to the original post included in the end of your diaspora* post.
 
 Usage:
-```
+```php
 add_filter( 'wp2d_posted_at_link_filter', 
             function( $default, $text, $link, $title, $linktitle ) {
                 return sprintf('%1$s [%2$s](%2$s "%3$s")', 
@@ -30,7 +30,7 @@ add_filter( 'wp2d_posted_at_link_filter',
 This filter controls which shortcodes are allowed in your diaspora* posts.
 
 Usage example: allow the shortcode ```foobar```
-```
+```php
 add_filter( 'wp2d_shortcodes_filter', 
             function( $shortcodes ) {
                 array_push( $shortcodes, 'foobar' );
@@ -42,7 +42,7 @@ add_filter( 'wp2d_shortcodes_filter',
 This filter manages the filters added to ```the_content```.
 
 Usage example: allow the 'foobar' filter to be applied when posting to diaspora*.
-```
+```php
 add_filter( 'wp2d_content_filters_filter', 
             function( $filters ) {
                 array_push( $filters, 'foobar' );
