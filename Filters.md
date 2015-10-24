@@ -19,8 +19,8 @@ This filter changes the link to the original post included in the end of your di
 Usage:
 ```
 add_filter( 'wp2d_posted_at_link_filter', 
-            function( $default, $text, $link, $title ) {
-                return sprintf('%1$s [%2$s](%2$s "Permalink")', 
-                    $text, $link );
-            }, 10, 4 );
+            function( $default, $text, $link, $title, $linktitle ) {
+                return sprintf('%1$s [%2$s](%2$s "%3$s")', 
+                    $text, $link, $linktitle );
+            }, 10, 5 );
 ```
