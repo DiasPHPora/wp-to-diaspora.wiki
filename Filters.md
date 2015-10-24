@@ -33,7 +33,7 @@ Usage example: allow the shortcode ```foobar```
 ```
 add_filter( 'wp2d_shortcodes_filter', 
             function( $shortcodes ) {
-                array_push( $shortcodes, 'foobar' 
+                array_push( $shortcodes, 'foobar' );
             }, 10, 1 );
 ```
 
@@ -44,6 +44,6 @@ Usage example: allow the 'foobar' filter to be applied when posting to diaspora*
 ```
 add_filter( 'wp2d_content_filters_filter', 
             function( $filters ) {
-                array_push( $filters, 'foobar' 
+                array_push( $filters, 'foobar' );
             }, 10, 1 );
 ```
