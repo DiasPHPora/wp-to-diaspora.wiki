@@ -25,3 +25,25 @@ add_filter( 'wp2d_posted_at_link_filter',
                     $text, $link, $linktitle );
             }, 10, 5 );
 ```
+
+### Shortcodes filter
+This filter controls which shortcodes are allowed in your diaspora* posts.
+
+Usage example: allow the shortcode ```foobar``
+```
+add_filter( 'wp2d_shortcodes_filter', 
+            function( $shortcodes ) {
+                array_push( $shortcodes, 'foobar' 
+            }, 10, 1 );
+```
+
+### Content filters filter
+This filter manages the filters added to ```the_content```.
+
+Usage example: allow the 'foobar' filter to be applied when posting to diaspora*.
+```
+add_filter( 'wp2d_content_filters_filter', 
+            function( $filters ) {
+                array_push( $filters, 'foobar' 
+            }, 10, 1 );
+```
