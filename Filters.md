@@ -41,7 +41,7 @@ add_filter( 'wp2d_shortcodes_filter',
 ### Content filters filter
 This filter manages the filters added to ```the_content```.
 
-Usage example: allow the 'foobar' filter to be applied when posting to diaspora*.
+Usage example: apply the 'foobar' filter when posting to diaspora*.
 ```php
 add_filter( 'wp2d_content_filters_filter', 
             function( $filters ) {
