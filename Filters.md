@@ -29,7 +29,7 @@ add_filter( 'wp2d_posted_at_link_filter',
 ### Shortcodes filter
 This filter controls which shortcodes are allowed in your diaspora* posts.
 
-Usage example: allow the shortcode ```foobar``
+Usage example: allow the shortcode ```foobar```
 ```
 add_filter( 'wp2d_shortcodes_filter', 
             function( $shortcodes ) {
