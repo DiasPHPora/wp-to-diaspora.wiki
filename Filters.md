@@ -1,7 +1,5 @@
 WP to diaspora* provides some filters to change it's default style.
 
-The examples above use markdown syntax inside sprintf function, but HTML can also be used.
-
 ### Title filter
 This filter changes the title, included in the beginning of your diaspora* post.
 
@@ -9,7 +7,7 @@ Usage:
 ```php
 add_filter( 'wp2d_title_filter', 
             function( $default, $link, $title ) {
-                return sprintf('[**%2$s**](%1$s %1$s")', 
+                return sprintf('<p><strong><a href="%1$s" title="%1$s">%2$s</a></strong></p>', 
                     $link, $title );
             }, 10, 3 );
 ```
@@ -21,7 +19,7 @@ Usage:
 ```php
 add_filter( 'wp2d_posted_at_link_filter', 
             function( $default, $text, $link, $title, $linktitle ) {
-                return sprintf('%1$s [%2$s](%2$s "%3$s")', 
+                return sprintf('<p><strong><a href="%2$s" title="%3$s">%1$s</a></strong></p>', 
                     $text, $link, $linktitle );
             }, 10, 5 );
 ```
