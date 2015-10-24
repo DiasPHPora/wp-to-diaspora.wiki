@@ -1,15 +1,16 @@
 WP to diaspora* provides some filters to change it's default style.
 
+The examples above use markdown syntax inside sprintf function, but HTML can also be used.
+
 ### Title filter
 This filter changes the title, included in the beginning of your diaspora* post.
 
-Usage example: for a ```<h3>``` title ```</h3>```,
+Usage:
 ```
 add_filter( 'wp2d_title_filter', 
             function( $default, $link, $title ) {
-                return sprintf('<p><h3><a href="%2$s" title="%1$s">%2$s</a></h3></p>', 
-                    $link,
-                    $title );
+                return sprintf('[**%2$s**](%1$s %1$s")', 
+                    $link, $title );
             }, 10, 3 );
 ```
 
