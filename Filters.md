@@ -6,10 +6,13 @@ This filter changes the title added at the beginning of your diaspora* post.
 Usage:
 ```php
 add_filter( 'wp2d_title_filter',
-            function( $default, $title, $permalink ) {
-                return sprintf( '<strong><a href="%2$s" title="%2$s">%1$s</a></strong>',
-                    $title, $permalink );
-            }, 10, 3 );
+            function( $wp2d_post, $default ) {
+                return sprintf(
+                    '<strong><a href="%2$s" title="%2$s">%1$s</a></strong>',
+		    $wp2d_post->post->post_title,
+                    get_the_permalink( $wp2d_post->ID )
+                );
+            }, 10, 2 );
 ```
 
 ### "Originally posted at" link filter
@@ -18,10 +21,14 @@ This filter changes the link to the original post added at the end of your diasp
 Usage:
 ```php
 add_filter( 'wp2d_posted_at_link_filter',
-            function( $default, $text, $permalink, $title ) {
-                return sprintf( '%1$s <a href="%2$s" title="%3$s">%2$s</a>',
-                    $text, $permalink, $title );
-            }, 10, 4 );
+            function( $wp2d_post, $default, $text ) {
+                return sprintf(
+                    '%1$s <a href="%3$s" title="%2$s">%3$s</a>',
+                    $text,
+                    $wp2d_post->post->post_title,
+                    get_the_permalink( $wp2d_post->ID )
+                );
+            }, 10, 3 );
 ```
 
 ### Captions filter
