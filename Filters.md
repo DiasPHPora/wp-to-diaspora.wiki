@@ -9,7 +9,7 @@ add_filter( 'wp2d_title_filter',
             function( $wp2d_post, $default ) {
                 return sprintf(
                     '<strong><a href="%2$s" title="%2$s">%1$s</a></strong>',
-		    $wp2d_post->post->post_title,
+                    $wp2d_post->post->post_title,
                     get_the_permalink( $wp2d_post->ID )
                 );
             }, 10, 2 );
