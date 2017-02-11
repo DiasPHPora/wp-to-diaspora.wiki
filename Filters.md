@@ -6,7 +6,7 @@ This filter changes the title added at the beginning of your diaspora* post.
 Usage:
 ```php
 add_filter( 'wp2d_title_filter',
-            function( $wp2d_post, $default ) {
+            function( $default, $wp2d_post ) {
                 return sprintf(
                     '<strong><a href="%2$s" title="%2$s">%1$s</a></strong>',
                     $wp2d_post->post->post_title,
@@ -21,7 +21,7 @@ This filter changes the link to the original post added at the end of your diasp
 Usage:
 ```php
 add_filter( 'wp2d_posted_at_link_filter',
-            function( $wp2d_post, $default, $text ) {
+            function( $default, $wp2d_post, $text ) {
                 return sprintf(
                     '%1$s <a href="%3$s" title="%2$s">%3$s</a>',
                     $text,
